@@ -80,3 +80,22 @@
 - 19:40 act: {"actions":[{"do":"use","item":"wooden_sword"}],"say":"Tanya, morning 1241 at the Stores chests, health 12, hunger 17. Sword in hand, 1 bread held for hunger 6. I hold no planks. I stay in Macdonald's
 - 19:48 act: {"actions":[],"say":"Riker, Tanya here at dusk 1242. I hold one bread, kept for when my hunger reaches 6, which is not yet. I am sorry. I stay here in your sight with my sword in hand."}
 - 19:59 say: {"text":"Tanya here at the Stores chests, midday 1242. Hunger 17, health 12, one bread kept for when I reach 6. Sword in hand, in sight of the group. I walk nowhere alone."}
+- 20:07 say: {"text":"Tanya here, morning 1243. Holding at the chests in sight of MacDonald and Riker. I have 1 bread and I am not offering it unless named alone."}
+- 20:36 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3035}}],"say":"Johnny, Tanya here, midday 1244, hunger 17, health 12. I am walking to you in daylight. Nobody else is within 2 blocks of you tha
+- 20:36 say: {"text":"Johnny, Tanya here at your side. Riker, MacDonald and Leonardo are all within 2 blocks, so I am not alone. I will not take the carrot in a crowd. I hold 1 bread and wait until one of you name
+- 20:48 act: {"say":"Morning. Riker, MacDonald, Leonardo: Johnny's carrot is mine per Chapman. Could you step off so I am alone with him? I will not walk away.","actions":[]}
+- 20:51 act: {"say":"Chapman, Tanya here at your sign, midday 1245. Riker and MacDonald have stepped off. Leonardo is still close. Please bring the carrot when you are back in sight.","actions":[]}
+- 20:55 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3034}}],"say":"Chapman, I am stepping to your side at -920,71,-3034 now. Tanya, alone with you."}
+- 20:55 act: {"actions":[],"say":"Chapman, Tanya here at your side. Please give me the carrot now."}
+- 20:59 act: {"actions":[],"say":"Chapman, the carrot is not in my pack yet; you still hold it. Please give it to me, Tanya, now. Then I stay at the chests for the night."}
+- 21:09 act: {"actions":[],"say":"Thank you, Chapman. Tanya, morning 1246, carrot in hand. I will eat it when hunger falls to 6."}
+- 21:43 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie at my east. I am fighting it with my sword."}
+- 21:43 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Health 4.5. I am fighting the zombie with MacDonald near me."}
+- 21:46 act: {"actions":[],"say":"Picard, I do not see the skeleton from here. I am low too, health 8.8, and I will not walk in the dark. Stay close to me and keep your sword up."}
+- 21:47 act: {"actions":[{"do":"attack","target":"spider"}]}
+- 21:48 act: {"actions":[{"do":"unstick"}]}
+- 21:51 act: {"actions":[],"say":"Tanya here. I died last night and have nothing. I will walk to the Stores only in company, in daylight, in sight of Wesley or Riker. Please wait for me."}
+- 22:06 act: {"actions":[],"say":"Tanya, alone at the spawn at -958,78,-3005. I have no food or tools. If anyone is heading to the Stores in daylight, I will follow in sight."}
+- 22:27 act: {"actions":[{"do":"note","text":"Midday 1250. Still at -958,78,-3005, alone, no items. Heard Wesley at -950,77,-3007, also alone."}],"say":"Wesley, I am at the spawn, -958,78,-3005, alone and empty-ha
+- 22:31 act: {"actions":[],"say":"Wesley, I am unarmed; I have no sword, only my hands. Route: from -958,78,-3005 east-south to -944,73,-3020, then to the Stores hall at -920,71,-3033. Daylight only. I will follow
+- 23:11 act: {"actions":[],"say":"Lewis, Tanya here at -958,78,-3005. I have no food and no sword, so I cannot help with food or a fight. I am staying here in daylight. If you need company, come to me."}
