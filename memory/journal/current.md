@@ -99,3 +99,47 @@
 - 22:27 act: {"actions":[{"do":"note","text":"Midday 1250. Still at -958,78,-3005, alone, no items. Heard Wesley at -950,77,-3007, also alone."}],"say":"Wesley, I am at the spawn, -958,78,-3005, alone and empty-ha
 - 22:31 act: {"actions":[],"say":"Wesley, I am unarmed; I have no sword, only my hands. Route: from -958,78,-3005 east-south to -944,73,-3020, then to the Stores hall at -920,71,-3033. Daylight only. I will follow
 - 23:11 act: {"actions":[],"say":"Lewis, Tanya here at -958,78,-3005. I have no food and no sword, so I cannot help with food or a fight. I am staying here in daylight. If you need company, come to me."}
+- 23:20 act: {"say":"Lewis, I hear you. I have nothing in hand and no food, but I'm here in daylight. I'll stay near and call out if anyone armed comes.","actions":[]}
+- 23:24 act: {"say":"Night. I am unarmed and have no materials, so I'm staying still at the spawn. Wcrusher, Lewis, if you are near, keep close to me.","actions":[]}
+- 23:25 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to my north-west is hitting me. I have no weapon, so I'm striking it with my hands."}
+- 23:25 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3013}}],"say":"Zack, Tanya coming to you now, away from the zombie. I'm unarmed, so I'm moving toward your group."}
+- 23:25 act: {"actions":[],"say":"Zack, I'm beside you at -954,78,-3013, unarmed, health 16. I'll stay right here at your side through the night."}
+- 23:25 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3013}}],"say":"Zack, I'm at -975,77,-3036, health 5, being hit by zombies. I'm heading back east to you now."}
+- 23:26 act: {"actions":[],"say":"Holding here with Zack and Trini until dawn, then the stores hall at -920,71,-3040 in your sight. I am unarmed and hungry, so I will take no food unless it is named to me alone."}
+- 23:27 act: {"actions":[{"do":"goto","target":"ag_zack_01"}],"say":"Zombie on me from the west, health 2.8. Going to Zack's side now, unarmed."}
+- 23:27 act: {"actions":[{"do":"goto","target":"ag_lewis_01"}],"say":"Zack is out of my sight. I am going to Lewis, unarmed, with a zombie closing from the south."}
+- 23:27 act: {"actions":[{"do":"goto","target":{"x":-953,"y":78,"z":-3021}}]}
+- 23:27 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Health 0.3, I have a wooden sword and I am fighting the zombie to the east."}
+- 23:27 act: {"actions":[{"do":"goto","target":{"x":-958,"y":79,"z":-3005}}],"say":"Unarmed, zombies on me at -966,81,-3030. Running north-east to the spawn at -958,79,-3005."}
+- 23:28 act: {"actions":[{"do":"goto","target":"ag_zack_01"}],"say":"I'm at the spawn, health 12.8, unarmed and hungry. Zack, I'm coming to your side and will hold with you until dawn."}
+- 23:30 act: {"say":"Daylight. I am unarmed with 2 dirt, health 5, hunger 17. Heading to the stores hall to stand with Lewis.","actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3040}}],"intent":{"goal":"reach
+- 23:34 act: {"say":"Zeoyellow, dawn 1253, at the stores chests with Zack in reach. Health 5, hunger 17, unarmed. I take food only when named alone; Chapman, if the potato is meant for me, name me alone.","actions
+- 23:37 act: {"say":"Chapman, Zack is still within 2 blocks of me, so I will not step in. I hold still at the stores hall, Zeoyellow, unarmed, health 5.","actions":[]}
+- 23:45 act: {"say":"Zeoyellow, morning 1254, at the stores chests with Zack. Health 5, hunger 17, unarmed. I will hold here. Nobody has named me for food; I wait for that.","actions":[]}
+- 23:49 act: {"say":"Chapman, Zeoyellow. Zack is 1.7 blocks from me, so I am not alone. Give me your position and I will step to within 2 blocks of you, away from Zack, and say my name there.","actions":[]}
+- 23:53 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3035}}],"say":"Chapman, I am walking to you alone, away from Zack."}
+- 23:53 act: {"say":"Zeoyellow, dusk 1254, at -919,71,-3036. Chapman is not in my sight and I am alone now. I hold still here and will not walk in the dark.","actions":[]}
+- 23:57 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3034}}],"say":"Chapman, Zeoyellow here, at -918,71,-3034. I stand alone in your reach and say my name: Zeoyellow, hungry, health 5."}
+- 00:01 act: {"actions":[],"say":"Zeoyellow here, still at -918,71,-3035, holding still. Tommy and Leonardo, please step back west so Chapman can hand me the potato alone. I am hungry, hunger 17."}
+- 00:07 act: {"actions":[{"do":"wait","seconds":5}],"say":"Zeoyellow, dusk 1255. Thank you, Chapman. I am picking up the potato from the ground here and I will hold still."}
+- 00:12 act: {"actions":[],"say":"Zeoyellow, midday 1255, at -918,71,-3035. My pack shows only dirt, so I do not have the potato. Chapman, where did it fall? Tommy, please step 3 blocks west so I can take Chapman'
+- 00:27 act: {"say":"Zeoyellow, morning 1256, at -918,71,-3035. Hunger 17, health 5.3, no food. I am the hungriest here. Chapman, Picard, Troi: when only I stand within 2 blocks, I will take one food.","actions":[
+- 00:47 act: {"say":"Zeoyellow, afternoon 1257, at -918,71,-3035, hunger 17. Chapman, I cannot see you from here, so I will not walk. If you step within 2 blocks of me, with Tommy and Riker clear, I will take one 
+- 00:59 act: {"say":"Zeoyellow, midday 1257, at -918,71,-3035. Holding still, unarmed, hunger 17, no food. I will not walk. If someone alone within 2 blocks can spare food, name me and I will come no closer.","int
+- 01:05 act: {"say":"Zeoyellow, night 1258, at -918,71,-3035. Troi, I am holding still and will not walk in the dark. If you come within 2 blocks of me alone and say so, I will take a potato."}
+- 01:19 act: {"say":"Zeoyellow, dusk 1258, at -918,71,-3035, holding still, hunger 17, no food. MacDonald, I am 4 blocks from you and will not walk at night. Name me if you come close."}
+- 01:27 act: {"say":"Zeoyellow, dawn 1259, at -918,71,-3035. Holding still, hunger 17, health 5. Trini, I will go with the group in daylight to the stores hall, only in sight of you all."}
+- 01:31 act: {"say":"Zeoyellow, midday 1259, at -918,71,-3035, alone with Riker 3 blocks off. Troi, I am in your sight, hunger 17, no food. If you are within 2 blocks of me, hand me the potato and I will take it. 
+- 01:41 act: {"say":"Zeoyellow, morning 1259, at -918,71,-3035. Holding still, hunger 17, no food. I will take food from anyone who comes within 2 blocks of me alone and names themselves."}
+- 01:45 act: {"say":"Zeoyellow, midday 1260, at -918,71,-3035, alone, holding still. Troi, I am here and I will take your potato. Hand it over when you can see me."}
+- 01:56 act: {"say":"Zeoyellow, morning 1260, at -918,71,-3035. Chapman, I am named for the last potato. Trini and Tommy are in reach of me, so I cannot take it yet. I will not walk. Come to me alone within 2 bloc
+- 02:17 act: {"actions":[],"say":"Zeoyellow, midday 1261, at -918,71,-3035, hunger 17, health 5.33, unarmed. Troi, I am named for one potato. I will come alone within 2 blocks only when Trini is out of reach. I ho
+- 02:33 act: {"actions":[],"say":"Zeoyellow, dawn 1262, at -918,71,-3035, hunger 17, health 5.33, unarmed. Troi, I am named for a potato. Trini and Zack are still in my reach, so I cannot come alone yet. I hold st
+- 03:09 act: {"say":"Zeoyellow, morning 1264, at -918,71,-3035, hunger 17, health 5.33, no food. Anyone with food who stands alone within 2 blocks of me and names themselves, I will take it. Trini, I still hold fo
+- 03:13 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3036}}],"say":"Zeoyellow, midday 1264, one step north toward Picard, alone in daylight, hunger 17. Picard, I name myself for the porkchop. Data,
+- 03:27 act: {"actions":[],"say":"Zeoyellow here, dawn 1265, at -918,71,-3035, hunger 17, no food. Picard, I am here and I hold still. Come within 2 blocks alone and I will take the porkchop. Trini, I hold for you
+- 03:31 act: {"actions":[],"say":"Zeoyellow, midday 1265, still at -918,71,-3035, hunger 17. Picard, I hear you are 3 blocks north. I will step toward you only when I can see you and you are alone. Otherwise I hol
+- 03:47 act: {"actions":[],"say":"Zeoyellow, midday 1266, at -918,71,-3035, hunger 17, no food, unarmed. Data, Picard, Leonardo: I see no one near me. I will take food only from someone who comes alone within 2 bl
+- 03:51 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3036}}],"say":"Zeoyellow, midday 1266, stepping one block north toward Picard, alone, in daylight. Picard, I am the one with no food; I name mys
+- 04:19 act: {"actions":[],"say":"Zeoyellow, midday 1267, at -918,71,-3035. Chapman, I see you beside me. I hold no food and no planks; I am waiting for whoever can spare food, alone within 2 blocks, naming themse
+- 04:23 act: {"actions":[],"say":"Troi, thank you for the potato. I cannot take it while Chapman stands beside me. When you are alone within 2 blocks of me, I will take it."}
