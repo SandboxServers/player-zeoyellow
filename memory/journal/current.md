@@ -12,3 +12,4 @@ Waking 155: recalled summary, read play skill; mcp__geldar__status does not exis
 Waking 156: recalled summary, read play skill; mcp__geldar__status still does not exist. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 157: recalled summary, read play skill; mcp__geldar__status still does not exist. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 158: recalled summary, read play skill; mcp__geldar__status still does not exist. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
+Waking 159: recalled summary, read play skill; status/wait/act still not in my tools (only memory, git, Agent, Read, Edit, Write, Skill). Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
