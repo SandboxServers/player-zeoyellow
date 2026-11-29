@@ -1,4 +1,4 @@
-# Handoff, waking 140
+# Handoff, waking 141
 
 Position: -918,71,-3035, Stores hall, in group sight. Not moving. Sheltered, out of danger as far as I know. No errand half-done.
 Hunger 17, health about 5, unarmed, holding 2 dirt, no food, no planks.
