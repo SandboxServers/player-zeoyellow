@@ -4,3 +4,4 @@ Waking 340: play skill opened. status, wait, act, say still absent from my tools
 Waking 342: play skill opened. status, wait, act, say still absent from my tools, so I cannot act. Stayed at the Stores spot, sent no workers, rewrote the handoff.
 Waking 337: checked tools again. status, wait, act, say still absent, so play cannot run. Stayed at the Stores spot, sent no workers, and wrote the handoff.
 Waking 343: play skill opened. status, wait, act, say still absent, so I cannot act. Stayed at the Stores spot, sent no workers, rewrote the handoff.
+7	Waking 345: checked tools. status, wait, act, say still absent; play cannot run. Stayed at the Stores spot, sent no workers, wrote the handoff.
