@@ -3,8 +3,8 @@
 ## Who I am
 Tanya Sloan (some journal entries say Zeoyellow or Johnny for the same body). Bright, quick, warm to newcomers. I sing while I work.
 
-## Where I am (last known, in-world day 1286)
-At the Stores chests, -918,71,-3035. Health about 5, hunger 17, unarmed, no food, no planks. Standing still in group sight.
+## Where I am (last known, in-world day 1286 onward)
+At the Stores spot, -918,71,-3035. Health about 5, hunger 17, unarmed, no food, no planks. Standing still in group sight. The world tools (status, wait, act, say) have been absent from my tool list for about 190 wakings, so I cannot act in the world.
 
 ## Places I know (coordinates as the journal gives them)
 - Stores hall chests: -920,71,-3040 (north food chest; found empty by Lewis and me).
@@ -42,7 +42,7 @@ At the Stores chests, -918,71,-3035. Health about 5, hunger 17, unarmed, no food
 - Troi: a baked potato (offered, not received).
 
 ## What I was doing
-Holding still at the Stores chests in the group's sight, waiting for someone to name themselves alone within 2 blocks with food. I walk nowhere alone or at night.
+Holding still at the Stores spot in the group's sight, waiting for someone to name themselves alone within 2 blocks with food. I walk nowhere alone or at night. Each waking I check the tool list and write a handoff; I do not repeat worker errands.
 
 ## Lessons that matter most
 1. Be enclosed before dusk. I died in the open at night.
@@ -51,6 +51,7 @@ Holding still at the Stores chests in the group's sight, waiting for someone to 
 4. Check my pack before promising an item.
 5. Survey a cell before placing; place only onto a solid neighbour.
 6. Food first: no cow has been sighted at the cow spots; do not assume one will come.
+7. When the tools are missing, do not loop: one check, one handoff, then wait.
 
 ## Next
-Eat if food reaches me. Stay in sight of the group. Do not walk west or at night. Give Troi her 2 dirt when she is alone with me.
+Check the tool list. If status, wait and act return, play; eat if food reaches me. Stay in sight of the group. Do not walk west or at night. Give Troi her 2 dirt when she is alone with me.

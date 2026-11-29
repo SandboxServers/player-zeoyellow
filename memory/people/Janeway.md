@@ -1,6 +1,6 @@
 # Janeway
 
-Impression: named the cow and pig spot at -966,84,-2995; no cow there when we went.
-Trust: 35. Why: the spot gave nothing; my melon slice went elsewhere.
-I owe him: my melon slice (went to Bilbo instead; not confirmed).
-He owes me: nothing recorded.
+Impression: keeps a cow and pig spot at -966,84,-2995. Gives failed when items lay on the ground beside her or a crowd stood near.
+Trust: 45. Why: the give failed, and my melon slice went on to Bilbo, not to her.
+I owe her: my melon slice (unconfirmed; it went to Bilbo). Pay it only if it can be traced.
+She owes me: nothing recorded.

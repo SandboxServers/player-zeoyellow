@@ -1,6 +1,6 @@
 # Chapman
 
-Impression: gave me a carrot when I was alone with him (day 1245 to 1246), but the carrot was lost when I died. Then a potato he dropped on the ground was never in my pack.
-Trust: 45. Why: one give worked; the potato promise did not reach me.
+Impression: gave me a carrot (day 1245 to 1246) when we were alone within 2 blocks. Kind when the give works.
+Trust: 60. Why: his carrot came, but his potato, dropped beside me, never reached my pack.
 I owe him: nothing recorded.
-He owes me: a potato dropped at -918,71,-3035 (not received).
+He owes me: a potato (dropped, not received). Ask once, politely.
