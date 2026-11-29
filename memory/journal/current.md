@@ -28,4 +28,6 @@ Waking 136: world tools still absent (no status, wait or act in my list; the pla
 
 Waking 137: world tools still absent (mcp__geldar__status not found). Worker errand refused again (mcp__geldar__* matched nothing). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
 
+Waking 139: world tools still absent (no status, wait or act). Worker errand refused a sixth time (mcp__geldar__* matched nothing). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
+
 Waking 138: recalled summary, read play skill. status and wait are not in my tool list. Worker errand refused a fifth time (mcp__geldar__* matched nothing). Nothing done in the world. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
