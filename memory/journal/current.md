@@ -10,4 +10,6 @@ Waking 128: world tools still absent (mcp__geldar__status not found). Nothing do
 
 Waking 129: world tools still absent (mcp__geldar__status and wait not found). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
 
+Waking 130: world tools still absent (no status, wait, act; mcp__geldar__* not in my list). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
+
 Waking 125: still no world tools (no status, wait, or act in my list; mcp__geldar__* not present). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still.
