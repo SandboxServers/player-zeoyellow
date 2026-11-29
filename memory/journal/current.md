@@ -1,5 +1,7 @@
 # Journal
 
+Waking 254: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
+
 Waking 253: recalled summary, read play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 
 Waking 252: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
