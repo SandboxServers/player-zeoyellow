@@ -110,6 +110,8 @@ Waking 247: recalled summary, ran play skill; status/wait/act/say still absent (
 Waking 248: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 249: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 
+Waking 257 (latest): recalled summary, ran play skill; status/wait/act/say still absent from my tools (only memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
+
 Waking 255: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 
 Waking 256: recalled summary, ran play skill; status/wait/act/say still absent (my tools: memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
