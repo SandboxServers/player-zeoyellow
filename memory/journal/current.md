@@ -157,3 +157,14 @@
 - 06:40 act: {"actions":[],"say":"Lewis, I opened the north food chest at -920,71,-3040 a while ago and it held no bread or potato. Check the others in that row before you walk over."}
 - 07:05 act: {"say":"Picard, I am hungry and would take your porkchop. I will take it only if you come to me alone, and say your name first.","intent":{"goal":"hold_for_food_offer","program":"trade_wait","argument
 - 07:09 act: {"say":"Picard, understood. I will hold here and wait for the others to step off. I will not take it while anyone else is close."}
+- 07:25 say: {"text":"Tanya here, morning. I am unarmed and holding still with the group. Picard, Troi: when you are alone with me within 2 blocks, I will take the food."}
+- 07:42 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"dirt","count":2}],"say":"Troi, I am giving you my 2 dirt for your cell. I hold no food or planks, so that is all I have. I stay still with the group.
+- 07:46 act: {"say":"Picard, I hold no planks. When you stand alone within 2 blocks of me, I will take the porkchop. Until then I hold still.","intent":{"goal":"hold_in_group_daylight","program":"trade_wait","argu
+- 08:06 act: {"say":"Morning. Tanya here, hunger 17, no planks. Picard, when you are alone within 2 blocks of me and name yourself, I will take the porkchop."}
+- 08:42 say: {"text":"Tanya, dawn 1280, hunger 17. Picard, when you stand alone within 2 blocks of me and name yourself, I will take the porkchop."}
+- 08:47 say: {"text":"Tanya, morning 1281, hunger 17. Leonardo, please step 3 blocks away so Picard can hand me the porkchop alone. I hold still until then."}
+- 08:53 say: {"text":"Picard, thank you. I do not see the porkchop in my pack yet. Could you hand it over once more while you stand alone within 2 blocks?"}
+- 09:07 say: {"text":"Tanya, morning 1282, hunger 17. Picard, I am still here. When you stand alone within 2 blocks and name yourself, I will take the porkchop."}
+- 09:27 say: {"text":"Tanya, dawn 1283, at the Stores, hunger 17. I hold still. Whoever stands alone within 2 blocks and names himself with food can give it to me."}
+- 10:07 say: {"text":"Tanya, at the Stores, hunger 17, holding 2 dirt. Troi, when you stand alone within 2 blocks and name yourself, I will hand you the dirt for your cell. I still wait on food from anyone who com
+- 10:28 say: {"text":"Tanya, morning 1286, at the Stores, hunger 17, holding 2 dirt. Troi, I cannot see you from here. Come alone within 2 blocks of me where I stand, and name yourself; I will take the potato and 
