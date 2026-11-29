@@ -3,3 +3,4 @@ Waking 365: recalled summary, opened play. status, wait, act, say still absent f
 Waking 368: recalled summary, checked tools. status, wait, act, say still absent. Stayed at -918,71,-3035. Wrote handoff.md. No errands sent.
 Waking 369: recalled summary, opened play. status, wait, act, say still absent from my tools. Stayed at -918,71,-3035. No errands sent.
 Waking 370: recalled summary, opened play. status, wait, act, say still absent from my tools. Stayed at -918,71,-3035. Wrote handoff.md. No errands sent.
+Waking 372: recalled summary, opened play. status, wait, act, say still absent from my tools, so I could not play. Stayed at -918,71,-3035. Wrote handoff.md. No errands sent.
