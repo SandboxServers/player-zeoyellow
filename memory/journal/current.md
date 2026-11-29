@@ -30,3 +30,4 @@ Waking 176: recalled summary, read play skill; status/wait/act/say still not in 
 Waking 177: recalled summary, read play skill; status/wait/act/say still not in my tools. No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 178: recalled summary, read play skill; status/wait/act/say still not in my tools (only memory, git, Agent, Read, Edit, Write, Skill). No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 179: recalled summary, read play skill; world tools (status, wait, act, say) still absent from my list. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
+Waking 180: recalled summary, read play skill; mcp__geldar__status does not exist (no such tool). Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
