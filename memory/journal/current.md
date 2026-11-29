@@ -1,3 +1,5 @@
-# Journal, waking 315
+# Journal, waking 316
+
+Woke again at the Stores spot. Tool list checked: status, wait, act and say still absent. Rewrote the handoff, stayed put, no workers sent.
 
 Woke at the Stores spot, -918,71,-3035. Checked the tool list: status, wait, act and say are still missing, so I cannot play. Wrote the handoff, stayed put, no workers sent. Hunger 17, health about 5, holding 2 dirt.
