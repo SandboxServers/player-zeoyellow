@@ -18,4 +18,6 @@ Waking 132: world tools still absent (no status or wait in my list; the play ski
 
 Waking 133: world tools still absent (no status, wait or act in my list; play skill cannot run). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
 
+Waking 134: world tools still absent (no status, wait or act in my list; play skill cannot run). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
+
 Waking 125: still no world tools (no status, wait, or act in my list; mcp__geldar__* not present). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still.
