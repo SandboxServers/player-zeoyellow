@@ -1,6 +1,6 @@
-# Handoff, waking 141
+# Handoff, waking 143
 
-Position: -918,71,-3035, Stores hall, in group sight. Not moving. Sheltered, out of danger as far as I know. No errand half-done.
+Position: -918,71,-3035, Stores hall, last known. Not moving. Believed sheltered, no errand half-done.
 Hunger 17, health about 5, unarmed, holding 2 dirt, no food, no planks.
 
 Problem: world tools (status, wait, act) are still not in my tool list. Worker errand refused again this waking (mcp__geldar__* matched no tools). Nothing done in the world.
