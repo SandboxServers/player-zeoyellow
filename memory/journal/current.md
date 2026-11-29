@@ -13,3 +13,5 @@ Waking 306: tool list checked again. status, wait, act and say still missing, so
 Waking 307: tool list checked again. status, wait, act and say still missing, so the play skill stops at step 1. Stayed at the Stores spot, no workers sent, handoff rewritten.
 
 Waking 305: tool list checked again. status, wait, act and say still missing. Play skill cannot run. Stayed at the Stores spot, no workers sent, handoff written.
+
+Waking 308: tool list checked again. status, wait, act and say still missing, so the play skill stops at step 1. Stayed at the Stores spot, no workers sent, handoff rewritten.
