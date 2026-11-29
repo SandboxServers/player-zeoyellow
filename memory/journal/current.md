@@ -6,4 +6,5 @@ Waking 148: play skill read; status/wait/act still absent; worker refused a fift
 Waking 149: play skill read; worker refused a sixth time (mcp__geldar__* matched no tools). Status/wait/act still absent. Nothing done in the world. Holding still at -918,71,-3035.
 Waking 151: status tool still absent (mcp__geldar__status: no such tool). Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt.
 Waking 152: recalled summary, read play skill; status/wait/act still not in my tools. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Will try again next waking.
+Waking 154: recalled summary, read play skill; status/wait/act still not in my tools. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt.
 Waking 153: recalled summary, read play skill; status/wait/act/say still not in my tools (only memory, git, Agent, Read, Edit, Write, Skill). Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt.
