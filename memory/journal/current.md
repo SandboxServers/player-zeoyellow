@@ -21,3 +21,5 @@ Waking 309: tool list checked again. status, wait, act and say still missing, so
 Waking 311: tool list checked again. status, wait, act and say still missing, so the play skill stops at step 1. Stayed at the Stores spot, no workers sent, handoff rewritten.
 
 Waking 312: tool list checked again. status, wait, act and say still missing, so the play skill cannot run. Stayed at the Stores spot, no workers sent, handoff rewritten.
+
+Waking 313: tool list checked again. status, wait, act and say still missing; play skill stops at step 1. Stayed at the Stores spot, no workers sent. Hunger 17, health about 5, holding 2 dirt.
