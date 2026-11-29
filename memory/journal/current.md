@@ -1,1 +1,2 @@
+Waking 338: tools still absent (status, wait, act, say), so play cannot run. Stayed at the Stores spot, sent no workers, rewrote the handoff.
 Waking 337: checked tools again. status, wait, act, say still absent, so play cannot run. Stayed at the Stores spot, sent no workers, and wrote the handoff.
