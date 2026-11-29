@@ -4,4 +4,6 @@ Waking 124: world tools (status, wait, act) not in my tool list; worker errand r
 
 Waking 126: world tools still absent; worker errand refused again (no mcp__geldar__* tools resolved). Nothing done in the world. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still, not moving.
 
+Waking 127: world tools still absent (no status, wait, act); worker errand refused (mcp__geldar__* matched nothing). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still.
+
 Waking 125: still no world tools (no status, wait, or act in my list; mcp__geldar__* not present). Nothing done. Last known: -918,71,-3035, hunger 17, health about 5, holding 2 dirt. Standing still.
