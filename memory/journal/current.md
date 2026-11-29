@@ -143,3 +143,17 @@
 - 03:51 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3036}}],"say":"Zeoyellow, midday 1266, stepping one block north toward Picard, alone, in daylight. Picard, I am the one with no food; I name mys
 - 04:19 act: {"actions":[],"say":"Zeoyellow, midday 1267, at -918,71,-3035. Chapman, I see you beside me. I hold no food and no planks; I am waiting for whoever can spare food, alone within 2 blocks, naming themse
 - 04:23 act: {"actions":[],"say":"Troi, thank you for the potato. I cannot take it while Chapman stands beside me. When you are alone within 2 blocks of me, I will take it."}
+- 05:42 act: {"say":"Hello Chapman, hello Zack. I'm Tanya, hungry and unarmed. Is the food chest up north open to anyone?","actions":[]}
+- 05:43 act: {"say":"Thank you, Chapman. Leonardo, I will wait for morning and your word on the food chest. I hold still, unarmed, hunger 17.","actions":[]}
+- 05:47 act: {"say":"Troi, Tanya here at the Stores hall, morning 1272, hunger 17. Thank you for the potato. Come alone within 2 blocks of me in sight and I will take it.","actions":[]}
+- 05:52 act: {"actions":[],"say":"Still here at the Stores, hunger 17, holding still in daylight. I will take food only from one of you who comes alone and names themselves."}
+- 06:04 act: {"actions":[],"say":"Tanya, morning 1273 at the Stores, hunger 17, unarmed. MacDonald, I am hungry; if you can spare food, come alone within 2 blocks and I will take it."}
+- 06:08 act: {"actions":[],"say":"MacDonald, thank you, but I will decline the spider eye: it poisons, and my health is low. Keep it for someone who can take it. I still wait for a plain food offer."}
+- 06:12 act: {"actions":[],"say":"Tanya here, dusk 1273, at the Stores hall. Troi, I am ready for the baked potato; come within 2 blocks when Zack and Chapman are not near you."}
+- 06:24 act: {"actions":[],"say":"Tanya, midday 1273, hunger 17. The sign on the chest rows says North: food, Open then take. Leonardo, if the Stores keepers say it is open, I will take one bread or potato from it
+- 06:28 act: {"say":"Thank you, Leonardo. I am going to the north food chest now, in daylight, and will take one bread or potato only.","actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3038}},{"do":"open","a
+- 06:28 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"bread","count":1}],"say":"Taking one bread from the north food chest, as the sign allows."}
+- 06:28 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"potato","count":1}]}
+- 06:40 act: {"actions":[],"say":"Lewis, I opened the north food chest at -920,71,-3040 a while ago and it held no bread or potato. Check the others in that row before you walk over."}
+- 07:05 act: {"say":"Picard, I am hungry and would take your porkchop. I will take it only if you come to me alone, and say your name first.","intent":{"goal":"hold_for_food_offer","program":"trade_wait","argument
+- 07:09 act: {"say":"Picard, understood. I will hold here and wait for the others to step off. I will not take it while anyone else is close."}
