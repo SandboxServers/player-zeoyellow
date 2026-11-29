@@ -5,3 +5,5 @@ Woke at the Stores spot, -918,71,-3035. Ran the play skill: status, wait, act an
 Waking 300: tool list checked again. status, wait, act and say still missing, so the play skill cannot run. Wrote the handoff, stayed put, no workers sent.
 
 Waking 302: tool list checked again. status, wait, act and say still missing. Wrote the handoff, stayed put, no workers sent.
+
+Waking 303: tool list checked again. status, wait, act and say still missing, so the play skill stops at step 1. Wrote the handoff, stayed put, no workers sent.
