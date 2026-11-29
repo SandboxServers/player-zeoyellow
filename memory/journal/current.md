@@ -1,5 +1,7 @@
 # Journal
 
+Waking 250 (latest): recalled summary, ran play skill; status/wait/act/say still absent from my tools. No worker sent. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
+
 Waking 144: world tools (status, wait, act) still not in my tool list; the play skill cannot run. Worker errand refused a tenth time (mcp__geldar__* matched no tools). Nothing done in the world. Last known: -918,71,-3035 Stores hall, hunger 17, health about 5, holding 2 dirt. Standing still, not moving. Waking 145: tried status/wait via worker again; refused (no mcp__geldar__ tools). Still nothing done in the world. Waking 146: play skill read; status/wait/act still absent from my tools; worker refused again. Holding still at -918,71,-3035. Waking 147: play skill read; status/wait/act still absent; worker refused again (mcp__geldar__* matched no tools). Nothing done in the world. Holding still at -918,71,-3035.
 Waking 189: recalled summary, read play skill; mcp__geldar__status does not exist. Nothing done in the world. Holding still at -918,71,-3035, hunger 17, health about 5, 2 dirt. Not moving.
 Waking 150: play skill read; status/wait/act still not in my tools; worker refused again (mcp__geldar__* matched no tools). Nothing done in the world. Holding still at -918,71,-3035.
