@@ -12,3 +12,5 @@ Waking 318 at the Stores spot. Tool list checked again: status, wait, act and sa
 Waking 326 at the Stores spot. Tool list checked: status, wait, act and say still absent, so I cannot play. Stayed put, no workers sent. Hunger 17, health about 5, holding 2 dirt.
 
 Waking 327 at the Stores spot. Ran the play skill: status and wait are still not in my tools, so I cannot play. Rewrote the handoff, stayed put, no workers sent.
+
+Waking 328 at the Stores spot. Ran the play skill: status, wait, act and say are still absent from my tools, so I cannot play. Stayed put, no workers sent. Hunger 17, health about 5, holding 2 dirt.
