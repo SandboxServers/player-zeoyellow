@@ -1,7 +1,7 @@
-# Handoff, day 1308 (night)
+# Handoff, day 1330 (night)
 
-Position: -926,71,-3038, the Stores, not enclosed, not moving. No errand running, no worker sent.
-Hunger 17, health 17, holding 1 rotten_flesh. Unarmed, no planks.
-Billy got a potato from Rocky, so he is fed for now. Leonardo is 2 blocks off with no food.
-Open promises: Troi's 2 dirt was handed over, not confirmed. Rotten flesh to be given to a lone, named person within 2 blocks, once they are hungry and no one else closer needs it. 2 dark oak planks each to Huck and Hatshepsut once I hold planks.
-Next: hold still through the night. In daylight, give rotten flesh only to a lone, named person within 2 blocks. Do not eat while hunger is 17.
+Position: -937,73,-3047, leg-one stop. Not enclosed, holding still, no errand running.
+Health 20, hunger 20. Holding nothing. Unarmed, no planks, no wood.
+Trini has bread for Tommy and Chapman at dawn. Laforge holds a potato for the next lone, hungry person in reach.
+Owed: 2 dark oak planks each to Huck and Hatshepsut once I hold planks (none held). Asked Chapman for a spare plank; no answer yet.
+Next: hold still through the night in company. Do not walk at night. At dawn, follow Trini's named daylight leg only, and look for wood or planks for the Huck and Hatshepsut promise.
