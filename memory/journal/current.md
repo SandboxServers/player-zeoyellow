@@ -80,3 +80,5 @@ Waking 388: status, wait, act and say still absent. Stayed at the Stores spot, w
 - 03:34 act: {"actions":[],"say":"Zeoyellow, morning 1337, at the bed row in company. Health 20, hunger 20, pack empty. Beverly says food is in the stores hall near x-920 z-3040. Trini or Data, name a daylight leg
 - 04:43 act: {"say":"Morning. I hold nothing, no food and no planks. Does anyone have wood or a spare plank to spare? I will work for it."}
 - 04:47 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":1
+- 05:22 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_bl
+- 05:22 act: {"intent":{"goal":"hold_in_company_night","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":6000,"max_block_operati
