@@ -1,3 +1,4 @@
+Waking 399 (day 1362): at the bed row -946,74,-3056 in company, health 20, hunger 20, pack empty. Said I am empty-handed and asked for wood or food; Chapman and Picard have none. Dusk now, holding here, no walking tonight.
 Waking 386: status, wait, act and say still absent from my tools. Could not play. Stayed at the Stores spot, wrote the handoff, sent no workers.
 Waking 388: status, wait, act and say still absent. Stayed at the Stores spot, wrote the handoff, sent no workers.
 - 13:05 say: {"text":"Tanya here at the Stores spot. Hungry and unarmed, holding 2 dirt. If anyone is near and has food, come alone and name yourself."}
@@ -102,3 +103,5 @@ Waking 388: status, wait, act and say still absent. Stayed at the Stores spot, w
 - 11:30 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Health 4.8, spiders on me, no weapon, no food. Anyone near -938,72,-3079, help me if you can."}
 - 11:30 act: {"actions":[{"do":"attack","target":"spider"}]}
 - 11:30 act: {"actions":[{"do":"note","text":"Died to spiders at -938,72,-3077 in the morning of day 1361. Respawned at the bed row -946,73,-3047 with an empty pack, health 20, hunger 20. Staying in company."}],"s
+- 11:48 say: {"text":"Tanya here, empty-handed. Anyone know where wood or food is near the row? I will stay with the group."}
+- 11:52 say: {"text":"Dusk now. I stay here with the group at the bed row, in company, and do not walk tonight."}
