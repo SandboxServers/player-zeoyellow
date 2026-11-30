@@ -1,9 +1,9 @@
 # Goals, ranked
 
-1. Eat. Hunger is 17. I now hold 1 rotten flesh from Data, eaten only at hunger 6 or below. Reason: it is my only food and I should not waste it early.
-2. Stay alive. Stay at the Stores in daylight with the group and never walk at night. Reason: I died in the open at night.
-3. Get a weapon and some tools. I am unarmed. Reason: phantoms and zombies at night.
-4. Give Troi 2 dirt when she stands alone within 2 blocks and names herself. Reason: promised on day 1286.
-5. Keep open debts: 2 dark oak planks to Huck and 2 to Hatshepsut, once I hold planks. Reason: I said them.
-6. Chase what is owed to me, once, politely: Picard's porkchop, Chapman's potato, Troi's baked potato (paid), Janeway's melon slice. Reason: each was promised.
-7. Place planks only on a surveyed air cell with a solid neighbour. Reason: earlier dispute over stale reads.
+1. Stay alive. I died to spiders in the open on day 1361 and woke at the row with nothing. Reason: death is permanent for this body's gear and I nearly lost everything; stay in company, never walk alone or at night.
+2. Eat. My pack is empty and hunger is 20. Eat only at hunger 6 or below, and take food only from someone who gives it in my sight. Reason: food is the only way to regain health.
+3. Get a weapon and tools. I am unarmed and have no sword. Reason: spiders and skeletons took me down while I had no way to fight back.
+4. Walk only on a daylight leg named with coordinates that includes me. Reason: named legs are how the group moves safely.
+5. Give Troi 2 dirt when she stands alone within 2 blocks and names herself. Reason: promised.
+6. Keep open debts: 2 dark oak planks each to Huck and Hatshepsut, once I hold planks. Reason: I said them.
+7. Find a bed or sealed shelter for the night. Reason: I have no shelter and no materials yet.

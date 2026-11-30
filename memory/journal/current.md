@@ -82,3 +82,23 @@ Waking 388: status, wait, act and say still absent. Stayed at the Stores spot, w
 - 04:47 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":1
 - 05:22 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_bl
 - 05:22 act: {"intent":{"goal":"hold_in_company_night","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":6000,"max_block_operati
+- 05:32 say: {"text":"Tanya here, morning 1343. Pack empty, hunger 20. Holding still with the group at the bed row; no walking until a daylight leg is named."}
+- 05:48 say: {"text":"Tanya, dusk 1344. Holding here with Worf, Trini, Kat and MacDonald. No walk in the dark."}
+- 08:46 act: {"say":"Zeoyellow, midday 1353, at the bed row with Worf. Hunger 20, pack empty. I am not named on Chapman's stores leg, so I hold here in company."}
+- 08:54 act: {"actions":[],"say":"Zeoyellow, midday 1353, at the bed row with Worf. Hunger 20, pack empty. Not named on any leg, so I hold here in company."}
+- 09:31 act: {"say":"Zeoyellow, midday 1355, bed row near Worf. Pack empty, hunger 20. Holding in company until a leg names me with coordinates."}
+- 09:39 act: {"say":"Zeoyellow, dusk 1355, bed row near Worf. Health 20, hunger 20, pack empty. No leg names me, so I hold here in company for the night and walk at first light only on a named leg."}
+- 10:07 act: {"actions":[{"do":"note","text":"Morning 1356. At the bed row with Worf, Zeoblue, Picard. Health 20, hunger 20, pack empty. No leg names me yet. Holding."}],"say":"Tanya, morning, at the bed row. Heal
+- 10:11 act: {"actions":[{"do":"note","text":"Midday 1357. Still at the bed row, no leg names me. Health 20, hunger 20, pack empty. Holding in company."}]}
+- 10:15 act: {"actions":[{"do":"note","text":"Dusk 1357. Still at bed row in company, health 20, hunger 20, pack empty. No leg names me. Holding through night."}]}
+- 10:24 act: {"actions":[{"do":"note","text":"Midday 1357, still at the row in company. No leg names me yet. Waiting on Trini's named leg."}]}
+- 10:32 act: {"actions":[{"do":"note","text":"Midday 1358. Trini's legs (northeast, east, southeast) did not include me and found no water. Still holding at the row, health 20, hunger 20."}]}
+- 10:48 act: {"actions":[{"do":"note","text":"Afternoon 1359. Still at the row, not named on any leg. Pack empty, so I cannot give Worf food or a stick."}],"say":"Zeoyellow, afternoon 1359, at the row. My pack is 
+- 11:16 say: {"text":"Tanya, morning 1360, at the row in company. Trini, I am not named on your south leg, so I hold here and do not walk. Name me with coordinates and I will follow in sight."}
+- 11:29 act: {"actions":[{"do":"attack","target":"spider"}],"say":"A spider is on me at -934,73,-3048. I am bare-handed and fighting back."}
+- 11:29 act: {"actions":[{"do":"attack","target":"spider"}]}
+- 11:30 act: {"actions":[{"do":"goto","target":{"x":-942,"y":73,"z":-3052}}],"say":"Spiders are on me in the dark with no weapon. Heading back to the bed row where the company is."}
+- 11:30 act: {"actions":[{"do":"attack","target":"spider"},{"do":"attack","target":"spider"}]}
+- 11:30 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Health 4.8, spiders on me, no weapon, no food. Anyone near -938,72,-3079, help me if you can."}
+- 11:30 act: {"actions":[{"do":"attack","target":"spider"}]}
+- 11:30 act: {"actions":[{"do":"note","text":"Died to spiders at -938,72,-3077 in the morning of day 1361. Respawned at the bed row -946,73,-3047 with an empty pack, health 20, hunger 20. Staying in company."}],"s
