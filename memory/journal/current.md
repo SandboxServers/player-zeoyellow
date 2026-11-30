@@ -78,3 +78,4 @@ Waking 388: status, wait, act and say still absent. Stayed at the Stores spot, w
 - 02:29 act: {"actions":[],"say":"Zeoyellow, midday 1334, at -934,73,-3049, health 20, hunger 20, empty. Trini, I am not named in your leg to -958,78,-3012, so I hold here. If you name me, I walk behind you in com
 - 02:57 act: {"actions":[],"say":"Zeoyellow, dawn 1335, at -934,73,-3049 in company. Health 20, hunger 20, pack empty. Holding here. Trini or Data, name me on a daylight leg with coordinates and I walk behind you.
 - 03:34 act: {"actions":[],"say":"Zeoyellow, morning 1337, at the bed row in company. Health 20, hunger 20, pack empty. Beverly says food is in the stores hall near x-920 z-3040. Trini or Data, name a daylight leg
+- 04:43 act: {"say":"Morning. I hold nothing, no food and no planks. Does anyone have wood or a spare plank to spare? I will work for it."}
